@@ -24,7 +24,7 @@ function Home() {
     console.log(products)
 
     const productsPerPage = 10
-    const totalPages = (products.length) / productsPerPage
+    const totalPages = Math.ceil((products.length) / productsPerPage)
     const endIndex=currentPage*10
     const startIndex=endIndex-10
 

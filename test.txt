@@ -1,0 +1,16 @@
+currentPage=1
+productsPerPage=10
+totalProducts=30
+totalPages=3
+
+
+30 Products -> 0 ------> 29
+
+products=[{}]
+
+currentPage 1 => 0-9 -> products.slice(startIndex,endIndex) -> products.slice(0,10)
+currentPage 2 => 10-19 -> Products.slice(10,20)
+currentPage 3 => 20-29 -> products.slice(20,30)
+
+endIndex=currentPage*10 
+startIndex=endIndex-10
